@@ -1,0 +1,10 @@
+streamlit==1.32.0
+pydantic-ai==0.0.14
+docling
+docling-core
+opensearch-py==2.4.2
+openai>=1.54.3
+python-dotenv==1.0.1
+sentence-transformers==2.5.1
+pypdf==4.0.1
+pandas==2.2.0
